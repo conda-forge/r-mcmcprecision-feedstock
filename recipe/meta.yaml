@@ -3,7 +3,7 @@
 
 package:
   name: r-mcmcprecision
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc2109165a7f147e7d2a782774617e328282e10cf2e0a54a2ef1bf064db9fa04
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
